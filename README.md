@@ -12,7 +12,7 @@ Stop dreading quarterly **IFTA (International Fuel Tax Agreement)** filings and 
 ## 📥 Download the Ready-to-Use Excel & Google Sheets System
 Get instant lifetime access to the complete automated workbook:
 
-👉 **[Download the 2027 Trucking IFTA & CPM Tracker on Gumroad](https://gumroad.comicxqgh)**
+👉 **[Download the 2027 Trucking IFTA & CPM Tracker on Gumroad](https://bitcmonk.gumroad.com/l/yhnveq)**
 
 ---
 *Tags: `ifta`, `trucking`, `owner-operator`, `fuel-tax`, `cost-per-mile`, `excel-template`, `google-sheets`*
